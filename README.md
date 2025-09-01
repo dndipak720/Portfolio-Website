@@ -72,3 +72,11 @@ This project is open source and available under the MIT License.
 ## 📧 Contact
 
 Feel free to reach out through the contact form on the website for any inquiries or collaboration opportunities.
+
+
+"homepage": "https://dndipak720.github.io/Portfolio",
+
+"predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
+    
+    
